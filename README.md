@@ -111,6 +111,7 @@ Alongside my academic and technical work, I have been actively involved in resea
 | Head of Talent Management          | Roots of Rise                               |
 | Operations Officer                 | TEDx JKKNIU                                 |
 | Acting Director of Event Management| MUNC-JKKNIU                                 |
+| Campus Ambassador                  | Programming Hero                            |
 |Founder & CEO                       | Sentinel eSports Bangladesh                 |
 |Owner & CEO                         | BD Heroes                                   |
 
