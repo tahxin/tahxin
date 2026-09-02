@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/Shahjalal Ahmed Nishat.png" alt="GitHub Banner" width="100%" />
+  <img src="./Shahjalal Ahmed Nishat.png" alt="GitHub Banner" width="100%" />
 </p>
 
 # Shahjalal Ahmed Nishat
