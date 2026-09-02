@@ -1,26 +1,139 @@
-### Hello, I'm Shahjalal Ahmed Nishat!
+<p align="center">
+  <img src="./assets/Shahjalal Ahmed Nishat.png" alt="GitHub Banner" width="100%" />
+</p>
 
-Welcome to my GitHub profile! I'm a student of **English Language and Literature** at Jatiya Kabi Kazi Nazrul Islam University, Bangladesh. My journey spans literature, linguistics, and the exciting realm of Natural Language Processing.
+# Shahjalal Ahmed Nishat
 
-#  About Me
--  Pursuing a degree in **English Language and Literature**, with expertise in linguistics, **Natural Language Processing** (NLP), and analysis.
--  Selected as **Officer for Operations at TEDx JKKNIU** and **Management Trainee Officer for the Content Team at SDC-JKKNIU**.
--  Serving as an **Executive Volunteer-International Service Wing-Rotaract Club-JKKNIU**.
+### Full-Stack Web Developer | Linguistics | AI & NLP
 
-#  Skills and Interests
-- **Linguistics**: Knowledge in phonetics, phonology, syntax, and applied linguistics.
-- **Language Modeling**: Aspiring to work with **LLMs** and contribute to advancements in NLP, leveraging my skills in both computational and applied linguistics.
-- **Programming**: Building foundational skills to support my goals in NLP and LLMs.
-- **Public Speaking & Event Management**
+I am a final-year student of **English Language and Literature** at **Jatiya Kabi Kazi Nazrul Islam University, Bangladesh**, working at the intersection of **software development, linguistics, and artificial intelligence**.
 
-#  Current Goals
-- **LLM Research**: Keen to explore and contribute to projects at the intersection of **language modeling** and **linguistics**.
-- **Open Source**: Interested in open-source projects that bridge linguistics and technology, particularly in **language learning**.
-- **Community Engagement**: Creating and managing content that inspires and informs, especially within the educational space.
+My interests include full-stack web development, Natural Language Processing, Computational Linguistics, and Large Language Models. With an academic background in linguistics and experience in modern web technologies, I am particularly interested in how technology can be used to understand, model, and work with human language.
 
-#  Connect with Me
-- **Email**: [shahjalalahmednishat@gmail.com](mailto:shahjalalahmednishat@gmail.com)
-- **LinkedIn**: [LinkedIn Profile](https://www.linkedin.com/in/shahjalal-ahmed-nishat/)
-- **Rotaract Projects**: Passionate about collaboration? Let’s connect and discuss community-driven projects that combine language, technology, and education.
+---
 
-Thank you for visiting my GitHub! I look forward to collaborating with like-minded individuals and contributing to impactful projects.
+## About Me
+
+My interests lie at the intersection of **language, technology, and research**.
+
+I build full-stack web applications and enjoy working with modern technologies across frontend and backend development. Alongside software development, I continue to explore artificial intelligence and Natural Language Processing through the perspective of my academic background in linguistics.
+
+Beyond technology, I have experience in research organizations, student leadership, content strategy, event management, and community development. These experiences have strengthened my ability to collaborate, communicate ideas, lead teams, and manage projects.
+
+---
+
+## 🛠️ Technologies & Tools I Use
+
+### 💻 Languages
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge\&logo=typescript\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=c%2B%2B\&logoColor=white)
+
+### 🌐 Frontend Development
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge\&logo=next.js\&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
+![Hero UI](https://img.shields.io/badge/Hero%20UI-000000?style=for-the-badge\&logo=nextui\&logoColor=white)
+![DaisyUI](https://img.shields.io/badge/daisyUI-5A0EF8?style=for-the-badge\&logo=daisyui\&logoColor=white)
+![ShadCN/UI](https://img.shields.io/badge/ShadCN%20UI-000000?style=for-the-badge\&logo=shadcnui\&logoColor=white)
+
+### ⚙️ Backend & Database
+
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge\&logo=node.js\&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge\&logo=express\&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge\&logo=mongodb\&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge\&logo=mongoose\&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge\&logo=sqlite\&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)
+
+### 🔒 Auth, Security & Payments
+
+![BetterAuth](https://img.shields.io/badge/BetterAuth-🔏-orange?style=for-the-badge)
+![OAuth](https://img.shields.io/badge/OAuth_2.0-blue?style=for-the-badge\&logo=oauth\&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-626CD9?style=for-the-badge\&logo=stripe\&logoColor=white)
+![SSLCommerz](https://img.shields.io/badge/SSLCommerz-006A4E?style=for-the-badge)
+
+### 🚀 DevOps, CI/CD & Infrastructure
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge\&logo=github\&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI/CD-⚙️-darkgreen?style=for-the-badge)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-131415?style=for-the-badge\&logo=railway\&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge\&logo=render\&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge\&logo=netlify\&logoColor=white)
+![Surge](https://img.shields.io/badge/Surge-000000?style=for-the-badge\&logo=surge\&logoColor=chartreuse)
+
+### 🐧 Environment & Design
+
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge\&logo=arch-linux\&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge\&logo=ubuntu\&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge\&logo=figma\&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+
+---
+
+## Research Interests
+
+My academic background in linguistics has shaped my interest in the relationship between **human language and technology**.
+
+I am particularly interested in:
+
+* Natural Language Processing
+* Large Language Models
+* Computational Linguistics
+* Artificial Intelligence
+* Language Technology
+* Phonetics and Phonology
+* Syntax
+* Language Acquisition
+* AI in Education
+* Market Insight
+* Literature
+
+I am interested in exploring how linguistic theory and computational approaches can complement one another in the development of more effective language technologies.
+
+---
+
+## Leadership & Experience
+
+Alongside my academic and technical work, I have been actively involved in research, leadership, and student organizations.
+
+| Position                           | Organization                                |
+| ---------------------------------  | ------------------------------------------- |
+| President                          | Glossary — English Department Language Club |
+| Vice President                     | JKKNIU Skill Development Club               |
+| General Secretary                  | JKKNIU Research Society                     |
+| Head of Talent Management          | Roots of Rise                               |
+| Operations Officer                 | TEDx JKKNIU                                 |
+| Acting Director of Event Management| MUNC-JKKNIU                                 |
+|Founder & CEO                       | Sentinel eSports Bangladesh                 |
+|Owner & CEO                         | BD Heroes                                   |
+
+These experiences have developed my skills in leadership, team coordination, research management, communication, content strategy, project management, and event operations.
+
+---
+
+## Current Focus
+
+I am currently focused on:
+
+* Building practical and scalable full-stack web applications.
+* Strengthening my understanding of software architecture and engineering practices.
+* Developing robust backend systems and APIs.
+* Building projects that solve practical problems.
+* Exploring Artificial Intelligence and Natural Language Processing.
+* Developing the technical and research foundation required to work with language technologies.
+
+My long-term interests lie at the intersection of **software engineering, Artificial Intelligence, linguistics, Natural Language Processing, and language technology**.
+
+---
+
+## Connect
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:shahjalalahmedtahxin@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/shahjalal-ahmed-nishat/)
